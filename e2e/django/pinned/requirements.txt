@@ -5,7 +5,7 @@ Django==3.0.14
 pytest==7.4.4
 # Not a client, and not optional. The suite's test module imports the msgpack
 # serializer at import time, so without this nothing collects at all.
-msgpack==1.0.5
+msgpack==1.2.3
 # Also not optional. The client's lock retries acquisition forever, so a lock
 # this server cannot grant is an infinite wait rather than a failure — and a
 # lane that hangs cannot be red, green, or read. A per-test bound turns every
