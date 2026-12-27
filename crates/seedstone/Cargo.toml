@@ -31,7 +31,7 @@ getrandom.workspace = true
 # lists and takes a free from another thread without a shared lock.
 # Declared here and nowhere else: the library crates and the simulator stay
 # on the system allocator, so nothing in the deterministic core depends on it.
-mimalloc = "0.1.52"
+mimalloc = "3.7.3"
 
 [lints]
 workspace = true
